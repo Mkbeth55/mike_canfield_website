@@ -72,6 +72,7 @@
     .caregiver-hero .eyebrow { color: var(--teal); }
     .caregiver-opening { display: grid; grid-template-columns: 1.1fr 1fr; gap: 45px; align-items: center; }
     .opening-video video { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: contain; border-radius: 14px; background: white; }
+    .holiday-card-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 370px), 1fr)); gap: 24px; }
     .opening-video .buttons { margin-top: 16px; align-items: center; }
     .opening-video button { border: 0; font: inherit; font-weight: bold; cursor: pointer; }
     .opening-video-note { color: #52675f; font-size: .85rem !important; margin: 8px 0 0; }
